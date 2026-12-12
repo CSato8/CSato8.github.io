@@ -1,0 +1,45 @@
+---
+layout: essay
+type: essay
+title: "They Trapped Me in a Box, a Black Box, a Black Box with AI"
+# All dates must be YYYY-MM-DD format!
+date: 2026-12-11
+published: true
+labels:
+  - Software Engineering
+  - ICS314
+  - AI
+---
+
+*They Trapped Me in a Box, a Black Box, a Black Box with AI*
+
+### Introduction
+
+  Generative AI is no stranger anymore. As the months and years go by it seems the world is quickly adapting every facet of our lives to include AI in some ways. No where is this better seen than in our education system and computer science related fields. Ever since the inception of ChatGPT over the COVID-19 lockdown, students have found themselves in a unique circumstance. Generative AI has offered the easy way to complete school work and tasks in very little amounts of time. While very convenient for a student's schedule, many have argued its actual effectiveness for teaching a subject. Of course, for some AI can bring a new way of explaining complex concepts that is easier to understand. Gone are the days where you have to spend hours looking through websites and YouTube videos to explain a single math equation. However, from personal experience, I can say that many do not use AI in this way. Many just seek for the completion of a task without much comprehension. A similar situation is happening in the software engineering field right now. Experienced software engineers have seen generative AI as a tool to speed up the coding process. These engineers still understand the code that is being written and don't just seek the complete the task as quickly as possible. However, who could deny the speed and efficiency that AI provides? Companies seeing this new opportunity are gravitating more towards AI coded applications due to its sheer speed.
+
+### Personal Experience with AI
+
+## Why No AI?
+
+  While I do see AI as a useful tool, especially in coding, I tend to stay away from it at any possible step. During my semester in ICS 314, I have witnessed many of my classmates completely rely on AI and have been told multiple times to adopt it into my workflow. And yet, I refused to use it during the entire semester up until my final project (I will explain later). Perhaps its stubbornness. I am a fine artist and every mention of generative AI ticks me off in one way or another. Even when in a completely different field, my association with using AI being lazy, uncreative, and without thought has stuck. Furthermore, any discussion about AI has lead my thoughts back to the environmental effects of it. My morals refused to let me use AI. Even when watching my classmates finish quizzes way earlier than me, I have felt that my skill level was enough to complete the tasks in the given amount of time. This goes for every aspect of the class: Experience quizzes, practice quizzes, quizzes, essays, learning, finding coding examples, explaining code, documenting code, and quality assurance. I found that all quizzes were complex yet short enough that AI stall me more when trying to understand what it just spat at me. Short essays are rather easy to type for me and I feel AI can't exactly capture my own voice clearly. Learning, finding coding examples, and explaining code can all be found on the internet just by searching a little bit. A majority of the concepts to learn were already provided on the class website, so there was no real need for me to use AI.
+
+## The Exception
+
+  As I mentioned before, although I refrained from using AI for a majority of the semester, I did use it for writing code for my final project.
+
+### Impact on Learning and Understanding
+
+  I can't exactly speak on my experience with learning with AI since I have abstained from using it up until my final project. A majority of my experience with AI has come from watching others use it with their own learning. I had a friend who was in a computer science class with me a year ago. While I had fully committed to learning all the course content through non AI means (usually this meant scouring stack overflow for answers to my coding problem), my friend took the complete opposite approach by coding every homework assignment with AI. What was the result? I feel that I came out of that class with a stronger understanding of the process to develop code for complex problems. My friend on the other hand, decided to drop his computer science major citing the fact that "he just didn't understand it all." So, make of that what you will. But, in my opinion the way that people have been using AI to "learn" concepts is more of a placebo effect, where the work gets done and you read back and think you understand everything. In reality, you don't.
+
+### Practical Applications
+
+### Challenges and Opportunities 
+
+### Comparative Analysis
+
+### Future Considerations
+
+  I think it is safe to say that AI will become more and more prevalent within the education of not just software engineering, but in computer science as a whole. While, it does offer some benefits it is quite the slippery slope. No matter how many times instructors tell students to use AI carefully, to not just have it spill out code while you click yes to everything, it will still happen. I would actually argue as time passes, more and more students will complete a computer science degree with very little understanding of how to actually code by themselves.
+
+### Conclusion
+
