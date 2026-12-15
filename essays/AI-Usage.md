@@ -27,13 +27,13 @@ labels:
 
   As I mentioned before, although I refrained from using AI for a majority of the semester, I did use it for writing code for my final project.
 
-### Impact on Learning and Understanding
+## Impact on Learning and Understanding
 
   I can't exactly speak on my experience with learning with AI since I have abstained from using it up until my final project. A majority of my experience with AI has come from watching others use it with their own learning. I had a friend who was in a computer science class with me a year ago. While I had fully committed to learning all the course content through non AI means (usually this meant scouring stack overflow for answers to my coding problem), my friend took the complete opposite approach by coding every homework assignment with AI. What was the result? I feel that I came out of that class with a stronger understanding of the process to develop code for complex problems. My friend on the other hand, decided to drop his computer science major citing the fact that "he just didn't understand it all." So, make of that what you will. But, in my opinion the way that people have been using AI to "learn" concepts is more of a placebo effect, where the work gets done and you read back and think you understand everything. In reality, you don't.
 
 ## Practical Applications
 
-  
+  Generative AI has of course been used, and been on the rise, in real world projects outside of education. Many websites and applications have been coded with the help of, if not entirely by AI. However I am not too familiar with specific projects, so I would like to bring up another field that has seen increasing dominance of AI, videogames. As of late, AI has been taking over the video game development process, from scripting to planning to designing. A notable example of this switch is Fortnite with their new season making use of AI assets and presumably AI code. Whether or not this is effective enough depends on many different factors. Does the game work? Yes it does, and I would bargain that the process of developing this new update was much quicker. However, the general consensus amongst the player base is negative. Many have sighted glaring bugs that shouldn't have made it to release. Others point towards the new AI skins that have a different visual language from the rest of the game. So, whether this new era of AI coded projects is effective really depends on what position you are in. From a consumer standpoint, it produces sloppy recreations of what people can already do. From a pure business standpoint it could be worth your time and money.
 
 ## Challenges and Opportunities 
 
