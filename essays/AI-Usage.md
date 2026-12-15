@@ -33,10 +33,16 @@ labels:
 
 ## Practical Applications
 
+  
+
 ## Challenges and Opportunities 
+
+  With my very limited use of AI I did find some minor inconsistencies. On one occasion when prompted on an error with a specific function, the AI changed the syntax of the code even when provided with the original file. Although I was still able to understand what the code was doing and implement it, it was quite confusing at the time. Perhaps this was due to the prompt coming after several other prompts, but I will never know. Luckily this was just on a single function on a single file. It is very worrying to think about what would happen if someone gave AI full access to our group's repo and this small hiccup applied to all our files.
 
 ## Comparative Analysis
 
+  In my opinion, traditional teaching still edges out AI assisted learning. In terms of engagement, AI definitely takes the cake for being able to explain and give real examples at the snap of a finger. Traditional teaching relies heavily on the instructor themselves, and not everyone is going to agree, understand, or like them to begin with. AI strips all of those variables away by being malleable to the individual. However, I am more interested in the knowledge retention aspect. Learning the traditional way means reading long books that can be convoluted, listening to lectures that don't quite make sense, and writing code that you may not understand fully at the time. But. by struggling to solve these problems we retain what we learn much better. AI skips much of this struggle by jumping straight to the answer. Sure you could have the AI explain why what it did was correct, and at the end of the day the task was complete, but chances are you won't remember the process it took to get there. So, at the end of the day I still feel learning the so called traditional way is much better. At least, it is much better for me.
+  
 ## Future Considerations
 
   I think it is safe to say that AI will become more and more prevalent within the education of not just software engineering, but in computer science as a whole. While, it does offer some benefits it is quite the slippery slope. No matter how many times instructors tell students to use AI carefully, to not just have it spill out code while you click yes to everything, it will still happen. I would actually argue as time passes, more and more students will complete a computer science degree with very little understanding of how to actually code by themselves.
