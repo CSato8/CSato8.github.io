@@ -25,7 +25,7 @@ labels:
 
 ### The Exception
 
-  As I mentioned before, although I refrained from using AI for a majority of the semester, I did use it for writing code for my final project.
+  As I mentioned before, although I refrained from using AI for a majority of the semester, I did use it for writing code for my final project. Under normal circumstances I would have stuck with my stubbornness, but for one thing or another more tasks got piled onto my plate than I would have hoped. And, due to the time restrictions on hand I didn't see another way to complete my tasks on schedule. The AI I chose to use was DeepSeek as I used it once before. When using DeepSeek I would normally prompt it on functions connecting to the database. In my experience, my confidence with routing to the database is shaky and takes a while for me to implement through trial and error.
 
 ## Impact on Learning and Understanding
 
