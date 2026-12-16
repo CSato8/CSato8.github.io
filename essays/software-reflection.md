@@ -11,3 +11,8 @@ labels:
 ---
 
 *Software Engineering Retrospective*
+
+## Coding Standards are Everywhere
+
+
+## Design Patterns Beyond Web Apps
