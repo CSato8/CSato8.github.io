@@ -21,7 +21,7 @@ summary: "A web application that allows UH students to share notes for all class
 <img class="img-fluid" src="../img/notes-notes-view.png">
 <img class="img-fluid" src="../img/group-page.png">
 <img class="img-fluid" src="../img/group-viewing-page.png">
-
+<img class="img-fluid" src="../img/account-page.png">
 
 ## Links
 <a href="https://uh-class-notes.vercel.app/" target="_blank">UH Class Notes<br>
