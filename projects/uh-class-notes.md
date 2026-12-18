@@ -15,6 +15,12 @@ summary: "A web application that allows UH students to share notes for all class
 ---
 <img class="img-fluid" src="../img/notes-banner.png">
 <img class="img-fluid" src="../img/notes-notes-view.png">
+<img class="img-fluid" src="../img/read-note-page.png">
+<img class="img-fluid" src="../img/your-notes-page.png">
+<img class="img-fluid" src="../img/create-note-page.png">
+<img class="img-fluid" src="../img/notes-notes-view.png">
+<img class="img-fluid" src="../img/group-page.png">
+<img class="img-fluid" src="../img/group-viewing-page.png">
 
 
 ## Links
